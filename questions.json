@@ -1,0 +1,25 @@
+{
+  "heading": "G8M2Eng_assessment_writing",
+  "topics": [
+    {
+      "heading": "Writing Activity",
+      "questions": [
+       
+        {
+          "questionNo": 1,
+          "type":"long",
+          "question": "After reading and analysing the text used here (A Room of One's Own by Virginia Woolf):<br><b><u>Write the literary analysis response</b></u><br>(You may use only ONE body paragraph)<br>Word Limit 250-300",
+          "text_area": "",
+          "answer": [""]
+        },
+         {
+          "questionNo": 2,
+          "type":"long",
+          "question": "<b>YOU MAY CHOOSE ONLY ONE OPTION TO ANSWER:</b><br><br>Write an argumentative essay on the following:<br><b><u>Climate change should be a compulsory subject in all schools. Argue your position.</b></u><br>(You may use only ONE body paragraph)<br>Word Limit 250-300 <div style = 'text-align : center'; ><b> OR</b> </div> Write a debate speech refuting the following resolution:<br><b><u>Smartphones have made people dumb </b></u><br>You may use only ONE body paragraph.<br>Word Limit: 300-400",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
